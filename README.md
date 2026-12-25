@@ -64,5 +64,120 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Zumigo is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Zumigo provides a digital identity verification platform that helps businesses prevent fraud by validating user identities in real time. The service offers document verification, biometric checks, and data enrichment to ensure compliance with KYC/AML regulations. It integrates via APIs for seamless onboarding, risk scoring, and continuous monitoring, supporting a range of industries including finance, e‑commerce, and sharing‑economy platforms.
+
+**Areas:** Company · IdentityVerification · FraudPrevention · KYC · API
+
+## Zumigo on APIs.io
+
+Everything profiled for Zumigo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zumigo/](https://apis.io/providers/zumigo/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Zumigo API](https://apis.io/apis/zumigo/zumigo-api-2/) — API documentation is available at the Zumigo Developer Portal.
+- [Zumigo API](https://apis.io/apis/zumigo/zumigo-api/) — Zumigo API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-25); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1ReviewConflictsResponse](https://apis.io/schemas/zumigo/zumigo-get-v1-review-conflicts-response/)
+- [PostV1CreateScriptRequest](https://apis.io/schemas/zumigo/zumigo-post-v1-create-script-request/)
+- [PostV1ManipulateEventRequest](https://apis.io/schemas/zumigo/zumigo-post-v1-manipulate-event-request/)
+- [PostV1ScheduleManipulationRequest](https://apis.io/schemas/zumigo/zumigo-post-v1-schedule-manipulation-request/)
+- [PostV1SetAccessControlRequest](https://apis.io/schemas/zumigo/zumigo-post-v1-set-access-control-request/)
+- [PostV1TriggerExternalManipulationRequest](https://apis.io/schemas/zumigo/zumigo-post-v1-trigger-external-manipulation-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Zumigo Context](https://apis.io/jsonld/zumigo/zumigo-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Zumigo API Rules](https://apis.io/rules/zumigo/zumigo-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Zumigo Authentication](https://apis.io/security/zumigo/zumigo-authentication/)
+- [Zumigo Domain Security](https://apis.io/security/zumigo/zumigo-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://zumigo.com/)
+- [Documentation](https://developers.zumigo.com/)
+- [Getting started](https://developers.zumigo.com/guides/quickstart)
+- [Blog](https://zumigo.com/category/blog/)
+- [Terms of service](https://zumigo.com/terms/)
+- [Privacy policy](https://zumigo.com/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 43.3** — developing · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.7 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 18.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zumigo/](https://apis.io/providers/zumigo/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Zumigo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/zumigo/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
